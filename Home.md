@@ -1,6 +1,6 @@
 ## Links
 
-- [Tutorial Video](https://youtu.be/9qaPLKr211o)
+- [Tutorial Video](https://youtu.be/4NFZwPhqeRs)
 - [Source Code](https://github.com/zigurous/unity-2048-tutorial)
 - [Discord](https://discord.gg/DdYyWVb)
 
