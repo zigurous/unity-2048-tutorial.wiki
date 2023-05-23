@@ -31,19 +31,19 @@ public class TileState : ScriptableObject
 ```
 Be sure to assign the sprite for each tile state asset in the Unity editor.
 
-In the `Tile` class, you'll need to replace the reference to the Text component with a reference to the Image component. However, there's a slight problem here. In the `Awake` function we are assigning a reference to the background image using `GetComponent`. If we replace the Text component with another Image component, there won't be a reliable way to distinguish which Image component is retrieved since there will be more than one. Instead, we can remove the `Awake` function entirely and make our component references public:
+In the `Tile` class, you'll need to replace the reference to the Text component with a reference to the Image component. However, there's a slight problem here. In the `Awake` function we are assigning a reference to the background image using `GetComponent`. If we replace the Text component with another Image component, there won't be a reliable way to distinguish which Image component is retrieved since there will be more than one. Instead, we can remove the `Awake` function entirely and add the `[SerializeField]` attribute to each of our references.
 ```csharp
 public class Tile : MonoBehaviour
 {
     //...
 
-    public Image background;
-    public Image image;
+    [SerializeField] private Image background;
+    [SerializeField] private Image image;
 
     //...
 }
 ```
-This allows us to manually assign the correct reference to each Image component. Make sure to go back into the Tile prefab and assign these references or you will get some errors when running the game.
+This allows us to manually assign the correct reference to each Image component in the Unity editor. Make sure to go back into the Tile prefab and assign these references or you will get some errors when running the game.
 
 Finally, in the `Tile` class we just need to update the `SetState` function to assign the sprite instead of set the text:
 ```csharp
