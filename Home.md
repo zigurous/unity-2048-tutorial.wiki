@@ -13,7 +13,7 @@
 
 ### Is the source project free to use anywhere?
 
-Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, so I am not responsible for how you decide to use the materials.
+Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, so I cannot be responsible for how you decide to use the materials.
 
 ### Can you use images instead of text on the tiles?
 
