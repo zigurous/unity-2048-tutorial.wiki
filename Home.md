@@ -29,7 +29,7 @@ public class TileState : ScriptableObject
     public Sprite sprite;
 }
 ```
-Be sure to assign the image for each tile state asset in the Unity editor.
+Be sure to assign the sprite for each tile state asset in the Unity editor.
 
 In the `Tile` class, you'll need to replace the reference to the Text component with a reference to the Image component. However, there's a slight problem here. In the `Awake` function we are assigning a reference to the background image using `GetComponent`. If we replace the Text component with another Image component, there won't be a reliable way to distinguish which Image component is retrieved since there will be more than one. Instead, we can remove the `Awake` function entirely and make our component references public:
 ```csharp
