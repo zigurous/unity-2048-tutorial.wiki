@@ -15,6 +15,8 @@
 
 Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, so I cannot be responsible for how you decide to use the materials.
 
+---
+
 ### Can you use images instead of text on the tiles?
 
 Yes, you can! Replace the Text component on your tile prefab with an Image component. In your `TileState` class, store a reference to the sprite you want to display for the tile state:
