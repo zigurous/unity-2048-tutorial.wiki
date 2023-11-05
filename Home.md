@@ -25,7 +25,7 @@ Yes, you can! Replace the Text component on your tile prefab with an Image compo
 public class TileState : ScriptableObject
 {
     public Color backgroundColor;
-    public Sprite icon;
+    public Sprite sprite;
     public int number;
 }
 ```
@@ -52,6 +52,6 @@ public void SetState(TileState state)
     this.state = state;
 
     background.color = state.backgroundColor;
-    icon.sprite = state.icon;
+    icon.sprite = state.sprite;
 }
 ```
