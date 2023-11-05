@@ -27,6 +27,7 @@ public class TileState : ScriptableObject
     public Color backgroundColor;
     public Color textColor;
     public Sprite sprite;
+    public int number;
 }
 ```
 Be sure to assign the sprite for each tile state asset in the Unity editor.
