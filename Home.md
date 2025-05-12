@@ -19,7 +19,7 @@ Yes, you are free to use the project for any purpose. However, keep in mind that
 
 ### Can you use images instead of text on the tiles?
 
-Yes, you can! Replace the Text component on your tile prefab with an Image component. In your `TileState` class, store a reference to the sprite you want to display for the tile state:
+Yes, you can! First, replace the Text component on your tile prefab with an Image component. In your `TileState` class, store a reference to the sprite you want to display for the tile state:
 ```csharp
 [CreateAssetMenu(menuName = "Tile State")]
 public class TileState : ScriptableObject
