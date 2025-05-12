@@ -45,11 +45,12 @@ public class Tile : MonoBehaviour
 ```
 This allows us to manually assign the correct reference to each Image component in the Unity editor. Make sure to go back into the Tile prefab and assign these references or you will get some errors when running the game.
 
-Finally, in the `Tile` class we just need to update the `SetState` function to assign the sprite instead of set the text: Replace
+Finally, in the `Tile` class we just need to update the `SetState` function to assign the sprite instead of set the text.
+Replace this line of code:
 ```csharp
 text.text = number.ToString();
 ```
-with
+with this line of code:
 ```csharp
 icon.sprite = state.sprite;
 ```
